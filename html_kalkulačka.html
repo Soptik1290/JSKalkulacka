@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalkulačka</title>
+    <link rel="stylesheet" href="css_kalkulačka.css">
+    <script src ="js_kalkulačka.js"></script>
+    <meta content="width=device-width, initial-scale=1.0, shrink-to-fit=yes, viewport-fit=cover" name="viewport">
+</head>
+<body>
+<div class="kalkulacka">
+    <form name="Kalkulačka" id="Kalkulačka">
+        <label for="input"></label><input type="text" name="input" id="input">
+        <div>
+            <input type="button" id="jedna" value="1" onclick="takeValue(document.getElementById('jedna').value)">
+            <input type="button" id="dva" value="2" onclick="takeValue(document.getElementById('dva').value)">
+            <input type="button" id="tri" value="3" onclick="takeValue(document.getElementById('tri').value)">
+            <input type="button" id="plus" value="+" onclick="takeValue(document.getElementById('plus').value)">
+        </div>
+        <div>
+            <input type="button" id="ctyri" value="4" onclick="takeValue(document.getElementById('ctyri').value)">
+            <input type="button" id="pet" value="5" onclick="takeValue(document.getElementById('pet').value)">
+            <input type="button" id="sest" value="6" onclick="takeValue(document.getElementById('sest').value)">
+            <input type="button" id="minus" value="-" onclick="takeValue(document.getElementById('minus').value)">
+        </div>
+        <div>
+            <input type="button" id="sedum" value="7" onclick="takeValue(document.getElementById('sedum').value)">
+            <input type="button" id="osm" value="8" onclick="takeValue(document.getElementById('osm').value)">
+            <input type="button" id="devet" value="9" onclick="takeValue(document.getElementById('devet').value)">
+            <input type="button" id="nasobeni" value="*" onclick="takeValue(document.getElementById('nasobeni').value)">
+        </div>
+        <div>
+            <input type="button" id="nula" value="0" onclick="takeValue(document.getElementById('nula').value)">
+            <input type="button" id="desetina" value="." onclick="takeValue(document.getElementById('desetina').value)">
+            <button type="button" id="mazat" value="" style="background-color: red; border-color: red" onclick="vymazani(document.getElementById('mazat').value)">C</button>
+            <input type="button" id="deleni" value="/" onclick="takeValue(document.getElementById('deleni').value)">
+        </div>
+        <div class="vysledek">
+            <input type="button" id="equal" value="=" onclick="vypocitani()">
+        </div>
+    </form>
+</div>
+</body>
+</html>
